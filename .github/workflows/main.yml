@@ -1,6 +1,7 @@
 name: AML Mod Compiler
 
 on:
+  workflows_dispatch:
   push:
     branches: [ "main" ]
   pull_request:
